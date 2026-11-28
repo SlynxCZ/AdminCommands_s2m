@@ -1,0 +1,224 @@
+// AdminCommands_s2m: Simplified Chinese phrases (chi). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"chi"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"chi"		"ADMIN"
+	}
+	"See Console"
+	{
+		"chi"		"请在控制台查看输出。"
+	}
+	"Players Only"
+	{
+		"chi"		"只有游戏中的玩家可以使用此功能。"
+	}
+	"Activity Kicked"
+	{
+		"chi"		"{1} 踢出了 {2}。"
+	}
+	"Activity Kicked Reason"
+	{
+		"chi"		"{1} 踢出了 {2}（{3}）。"
+	}
+	"Activity Slayed"
+	{
+		"chi"		"{1} 处死了 {2}。"
+	}
+	"Activity Slapped"
+	{
+		"chi"		"{1} 掌掴了 {2}，造成 {3} 点伤害。"
+	}
+	"Activity Respawned"
+	{
+		"chi"		"{1} 复活了 {2}。"
+	}
+	"Activity Team T"
+	{
+		"chi"		"{1} 将 {2} 移到了恐怖分子。"
+	}
+	"Activity Team CT"
+	{
+		"chi"		"{1} 将 {2} 移到了反恐精英。"
+	}
+	"Activity Team Spectator"
+	{
+		"chi"		"{1} 将 {2} 移到了观察者。"
+	}
+	"Activity Swapped"
+	{
+		"chi"		"{1} 交换了 {2} 的队伍。"
+	}
+	"Activity Map"
+	{
+		"chi"		"{1} 正在将地图更换为 {2}。"
+	}
+	"Activity Restart"
+	{
+		"chi"		"{1} 重新开始了游戏。"
+	}
+	"Activity Cvar"
+	{
+		"chi"		"{1} 将 {2} 设置为 \"{3}\"。"
+	}
+	"Activity Exec"
+	{
+		"chi"		"{1} 执行了 {2}。"
+	}
+	"Log Rcon"
+	{
+		"chi"		"{1} 执行了 rcon：{2}"
+	}
+	"Kicked Reason"
+	{
+		"chi"		"你被 {1} 踢出：{2}"
+	}
+	"Kicked No Reason"
+	{
+		"chi"		"你被 {1} 踢出了。"
+	}
+	"Kick Usage"
+	{
+		"chi"		"用法：sm_kick <目标> [原因]"
+	}
+	"Slay Usage"
+	{
+		"chi"		"用法：sm_slay <目标>"
+	}
+	"Slap Usage"
+	{
+		"chi"		"用法：sm_slap <目标> [伤害]"
+	}
+	"Respawn Usage"
+	{
+		"chi"		"用法：sm_respawn <目标>"
+	}
+	"Respawn Nobody"
+	{
+		"chi"		"没有可复活的玩家：只能复活队伍中已死亡的玩家。"
+	}
+	"Team Usage"
+	{
+		"chi"		"用法：sm_team <目标> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"chi"		"用法：sm_swap <目标>"
+	}
+	"Swap Nobody"
+	{
+		"chi"		"没有可交换的玩家：观察者保持不变。"
+	}
+	"Map Usage"
+	{
+		"chi"		"用法：sm_map <地图>"
+	}
+	"Map Not Found"
+	{
+		"chi"		"地图 {1} 不存在。"
+	}
+	"Rcon Usage"
+	{
+		"chi"		"用法：sm_rcon <命令>"
+	}
+	"Rcon Sent"
+	{
+		"chi"		"已发送到服务器控制台：{1}"
+	}
+	"Cvar Usage"
+	{
+		"chi"		"用法：sm_cvar <cvar> [值]"
+	}
+	"Cvar Not Found"
+	{
+		"chi"		"ConVar {1} 不存在。"
+	}
+	"Cvar Protected"
+	{
+		"chi"		"{1} 受保护：需要 rcon 权限。"
+	}
+	"Cvar Value"
+	{
+		"chi"		"{1} 的值为 \"{2}\"。"
+	}
+	"Exec Usage"
+	{
+		"chi"		"用法：sm_exec <文件>"
+	}
+	"Menu Title"
+	{
+		"chi"		"管理员菜单"
+	}
+	"Menu Kick"
+	{
+		"chi"		"踢出玩家"
+	}
+	"Menu Slay"
+	{
+		"chi"		"处死玩家"
+	}
+	"Menu Slap"
+	{
+		"chi"		"掌掴玩家"
+	}
+	"Menu Respawn"
+	{
+		"chi"		"复活玩家"
+	}
+	"Menu Team"
+	{
+		"chi"		"将玩家移到队伍"
+	}
+	"Menu Map"
+	{
+		"chi"		"更换地图"
+	}
+	"Menu Restart"
+	{
+		"chi"		"重新开始游戏"
+	}
+	"Menu Nothing"
+	{
+		"chi"		"没有你可以使用的选项"
+	}
+	"Menu Pick Player"
+	{
+		"chi"		"选择玩家"
+	}
+	"Menu No Players"
+	{
+		"chi"		"没有符合条件的玩家"
+	}
+	"Menu Slap Damage"
+	{
+		"chi"		"掌掴伤害"
+	}
+	"Menu Pick Team"
+	{
+		"chi"		"选择队伍"
+	}
+	"Menu Pick Map"
+	{
+		"chi"		"选择地图"
+	}
+	"Menu No Maps"
+	{
+		"chi"		"列表中没有地图"
+	}
+	"Team T"
+	{
+		"chi"		"恐怖分子"
+	}
+	"Team CT"
+	{
+		"chi"		"反恐精英"
+	}
+	"Team Spectator"
+	{
+		"chi"		"观察者"
+	}
+}

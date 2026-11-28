@@ -1,0 +1,224 @@
+// AdminCommands_s2m: Danish phrases (da). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"da"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"da"		"ADMIN"
+	}
+	"See Console"
+	{
+		"da"		"Se resultatet i din konsol."
+	}
+	"Players Only"
+	{
+		"da"		"Kun en spiller i spillet kan bruge dette."
+	}
+	"Activity Kicked"
+	{
+		"da"		"{1} kickede {2}."
+	}
+	"Activity Kicked Reason"
+	{
+		"da"		"{1} kickede {2} ({3})."
+	}
+	"Activity Slayed"
+	{
+		"da"		"{1} dræbte {2}."
+	}
+	"Activity Slapped"
+	{
+		"da"		"{1} gav {2} en lussing for {3} skade."
+	}
+	"Activity Respawned"
+	{
+		"da"		"{1} genoplivede {2}."
+	}
+	"Activity Team T"
+	{
+		"da"		"{1} flyttede {2} til terroristerne."
+	}
+	"Activity Team CT"
+	{
+		"da"		"{1} flyttede {2} til antiterroristerne."
+	}
+	"Activity Team Spectator"
+	{
+		"da"		"{1} flyttede {2} til tilskuerne."
+	}
+	"Activity Swapped"
+	{
+		"da"		"{1} byttede hold for {2}."
+	}
+	"Activity Map"
+	{
+		"da"		"{1} skifter banen til {2}."
+	}
+	"Activity Restart"
+	{
+		"da"		"{1} genstartede spillet."
+	}
+	"Activity Cvar"
+	{
+		"da"		"{1} satte {2} til \"{3}\"."
+	}
+	"Activity Exec"
+	{
+		"da"		"{1} kørte {2}."
+	}
+	"Log Rcon"
+	{
+		"da"		"{1} kørte rcon: {2}"
+	}
+	"Kicked Reason"
+	{
+		"da"		"Du blev kicket af {1}: {2}"
+	}
+	"Kicked No Reason"
+	{
+		"da"		"Du blev kicket af {1}."
+	}
+	"Kick Usage"
+	{
+		"da"		"Brug: sm_kick <mål> [grund]"
+	}
+	"Slay Usage"
+	{
+		"da"		"Brug: sm_slay <mål>"
+	}
+	"Slap Usage"
+	{
+		"da"		"Brug: sm_slap <mål> [skade]"
+	}
+	"Respawn Usage"
+	{
+		"da"		"Brug: sm_respawn <mål>"
+	}
+	"Respawn Nobody"
+	{
+		"da"		"Ingen at genoplive: kun døde spillere på et hold kan genoplives."
+	}
+	"Team Usage"
+	{
+		"da"		"Brug: sm_team <mål> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"da"		"Brug: sm_swap <mål>"
+	}
+	"Swap Nobody"
+	{
+		"da"		"Ingen at bytte: tilskuere bliver, hvor de er."
+	}
+	"Map Usage"
+	{
+		"da"		"Brug: sm_map <bane>"
+	}
+	"Map Not Found"
+	{
+		"da"		"Banen {1} findes ikke."
+	}
+	"Rcon Usage"
+	{
+		"da"		"Brug: sm_rcon <kommando>"
+	}
+	"Rcon Sent"
+	{
+		"da"		"Sendt til serverkonsollen: {1}"
+	}
+	"Cvar Usage"
+	{
+		"da"		"Brug: sm_cvar <cvar> [værdi]"
+	}
+	"Cvar Not Found"
+	{
+		"da"		"ConVar {1} findes ikke."
+	}
+	"Cvar Protected"
+	{
+		"da"		"{1} er beskyttet: kræver rcon-tilladelsen."
+	}
+	"Cvar Value"
+	{
+		"da"		"{1} er \"{2}\"."
+	}
+	"Exec Usage"
+	{
+		"da"		"Brug: sm_exec <fil>"
+	}
+	"Menu Title"
+	{
+		"da"		"Adminmenu"
+	}
+	"Menu Kick"
+	{
+		"da"		"Kick en spiller"
+	}
+	"Menu Slay"
+	{
+		"da"		"Dræb en spiller"
+	}
+	"Menu Slap"
+	{
+		"da"		"Giv en spiller en lussing"
+	}
+	"Menu Respawn"
+	{
+		"da"		"Genopliv en spiller"
+	}
+	"Menu Team"
+	{
+		"da"		"Flyt en spiller til et hold"
+	}
+	"Menu Map"
+	{
+		"da"		"Skift bane"
+	}
+	"Menu Restart"
+	{
+		"da"		"Genstart spillet"
+	}
+	"Menu Nothing"
+	{
+		"da"		"Intet, du må bruge"
+	}
+	"Menu Pick Player"
+	{
+		"da"		"Vælg en spiller"
+	}
+	"Menu No Players"
+	{
+		"da"		"Ingen spiller passer"
+	}
+	"Menu Slap Damage"
+	{
+		"da"		"Lussingens skade"
+	}
+	"Menu Pick Team"
+	{
+		"da"		"Vælg et hold"
+	}
+	"Menu Pick Map"
+	{
+		"da"		"Vælg en bane"
+	}
+	"Menu No Maps"
+	{
+		"da"		"Ingen baner på listen"
+	}
+	"Team T"
+	{
+		"da"		"Terrorister"
+	}
+	"Team CT"
+	{
+		"da"		"Antiterrorister"
+	}
+	"Team Spectator"
+	{
+		"da"		"Tilskuere"
+	}
+}

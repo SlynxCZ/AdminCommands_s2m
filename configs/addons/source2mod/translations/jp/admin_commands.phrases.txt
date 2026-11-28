@@ -1,0 +1,224 @@
+// AdminCommands_s2m: Japanese phrases (jp). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"jp"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"jp"		"ADMIN"
+	}
+	"See Console"
+	{
+		"jp"		"出力はコンソールを確認してください。"
+	}
+	"Players Only"
+	{
+		"jp"		"ゲーム内のプレイヤーのみ使用できます。"
+	}
+	"Activity Kicked"
+	{
+		"jp"		"{1}が{2}をキックしました。"
+	}
+	"Activity Kicked Reason"
+	{
+		"jp"		"{1}が{2}をキックしました（{3}）。"
+	}
+	"Activity Slayed"
+	{
+		"jp"		"{1}が{2}をスレイしました。"
+	}
+	"Activity Slapped"
+	{
+		"jp"		"{1}が{2}を{3}ダメージでスラップしました。"
+	}
+	"Activity Respawned"
+	{
+		"jp"		"{1}が{2}をリスポーンさせました。"
+	}
+	"Activity Team T"
+	{
+		"jp"		"{1}が{2}をテロリストに移動しました。"
+	}
+	"Activity Team CT"
+	{
+		"jp"		"{1}が{2}をカウンターテロリストに移動しました。"
+	}
+	"Activity Team Spectator"
+	{
+		"jp"		"{1}が{2}を観戦者に移動しました。"
+	}
+	"Activity Swapped"
+	{
+		"jp"		"{1}が{2}のチームを入れ替えました。"
+	}
+	"Activity Map"
+	{
+		"jp"		"{1}がマップを{2}に変更しています。"
+	}
+	"Activity Restart"
+	{
+		"jp"		"{1}がゲームをリスタートしました。"
+	}
+	"Activity Cvar"
+	{
+		"jp"		"{1}が{2}を\"{3}\"に設定しました。"
+	}
+	"Activity Exec"
+	{
+		"jp"		"{1}が{2}を実行しました。"
+	}
+	"Log Rcon"
+	{
+		"jp"		"{1}がrconを実行: {2}"
+	}
+	"Kicked Reason"
+	{
+		"jp"		"{1}によってキックされました: {2}"
+	}
+	"Kicked No Reason"
+	{
+		"jp"		"{1}によってキックされました。"
+	}
+	"Kick Usage"
+	{
+		"jp"		"使い方: sm_kick <対象> [理由]"
+	}
+	"Slay Usage"
+	{
+		"jp"		"使い方: sm_slay <対象>"
+	}
+	"Slap Usage"
+	{
+		"jp"		"使い方: sm_slap <対象> [ダメージ]"
+	}
+	"Respawn Usage"
+	{
+		"jp"		"使い方: sm_respawn <対象>"
+	}
+	"Respawn Nobody"
+	{
+		"jp"		"リスポーンできる対象がいません: チームに所属する死亡中のプレイヤーのみ可能です。"
+	}
+	"Team Usage"
+	{
+		"jp"		"使い方: sm_team <対象> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"jp"		"使い方: sm_swap <対象>"
+	}
+	"Swap Nobody"
+	{
+		"jp"		"入れ替える対象がいません: 観戦者はそのままです。"
+	}
+	"Map Usage"
+	{
+		"jp"		"使い方: sm_map <マップ>"
+	}
+	"Map Not Found"
+	{
+		"jp"		"マップ{1}は存在しません。"
+	}
+	"Rcon Usage"
+	{
+		"jp"		"使い方: sm_rcon <コマンド>"
+	}
+	"Rcon Sent"
+	{
+		"jp"		"サーバーコンソールに送信しました: {1}"
+	}
+	"Cvar Usage"
+	{
+		"jp"		"使い方: sm_cvar <cvar> [値]"
+	}
+	"Cvar Not Found"
+	{
+		"jp"		"ConVar {1}は存在しません。"
+	}
+	"Cvar Protected"
+	{
+		"jp"		"{1}は保護されています: rcon権限が必要です。"
+	}
+	"Cvar Value"
+	{
+		"jp"		"{1}は\"{2}\"です。"
+	}
+	"Exec Usage"
+	{
+		"jp"		"使い方: sm_exec <ファイル>"
+	}
+	"Menu Title"
+	{
+		"jp"		"管理者メニュー"
+	}
+	"Menu Kick"
+	{
+		"jp"		"プレイヤーをキック"
+	}
+	"Menu Slay"
+	{
+		"jp"		"プレイヤーをスレイ"
+	}
+	"Menu Slap"
+	{
+		"jp"		"プレイヤーをスラップ"
+	}
+	"Menu Respawn"
+	{
+		"jp"		"プレイヤーをリスポーン"
+	}
+	"Menu Team"
+	{
+		"jp"		"プレイヤーをチームに移動"
+	}
+	"Menu Map"
+	{
+		"jp"		"マップを変更"
+	}
+	"Menu Restart"
+	{
+		"jp"		"ゲームをリスタート"
+	}
+	"Menu Nothing"
+	{
+		"jp"		"使用できる項目がありません"
+	}
+	"Menu Pick Player"
+	{
+		"jp"		"プレイヤーを選択"
+	}
+	"Menu No Players"
+	{
+		"jp"		"該当するプレイヤーがいません"
+	}
+	"Menu Slap Damage"
+	{
+		"jp"		"スラップのダメージ"
+	}
+	"Menu Pick Team"
+	{
+		"jp"		"チームを選択"
+	}
+	"Menu Pick Map"
+	{
+		"jp"		"マップを選択"
+	}
+	"Menu No Maps"
+	{
+		"jp"		"リストにマップがありません"
+	}
+	"Team T"
+	{
+		"jp"		"テロリスト"
+	}
+	"Team CT"
+	{
+		"jp"		"カウンターテロリスト"
+	}
+	"Team Spectator"
+	{
+		"jp"		"観戦者"
+	}
+}

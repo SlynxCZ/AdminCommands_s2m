@@ -1,0 +1,224 @@
+// AdminCommands_s2m: European Portuguese phrases (pt_p). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"pt_p"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"pt_p"		"ADMIN"
+	}
+	"See Console"
+	{
+		"pt_p"		"Vê o resultado na tua consola."
+	}
+	"Players Only"
+	{
+		"pt_p"		"Apenas um jogador em jogo pode usar isto."
+	}
+	"Activity Kicked"
+	{
+		"pt_p"		"{1} expulsou {2}."
+	}
+	"Activity Kicked Reason"
+	{
+		"pt_p"		"{1} expulsou {2} ({3})."
+	}
+	"Activity Slayed"
+	{
+		"pt_p"		"{1} matou {2}."
+	}
+	"Activity Slapped"
+	{
+		"pt_p"		"{1} deu uma chapada a {2} com {3} de dano."
+	}
+	"Activity Respawned"
+	{
+		"pt_p"		"{1} reviveu {2}."
+	}
+	"Activity Team T"
+	{
+		"pt_p"		"{1} moveu {2} para os terroristas."
+	}
+	"Activity Team CT"
+	{
+		"pt_p"		"{1} moveu {2} para os contraterroristas."
+	}
+	"Activity Team Spectator"
+	{
+		"pt_p"		"{1} moveu {2} para os espectadores."
+	}
+	"Activity Swapped"
+	{
+		"pt_p"		"{1} trocou a equipa de {2}."
+	}
+	"Activity Map"
+	{
+		"pt_p"		"{1} está a mudar o mapa para {2}."
+	}
+	"Activity Restart"
+	{
+		"pt_p"		"{1} reiniciou o jogo."
+	}
+	"Activity Cvar"
+	{
+		"pt_p"		"{1} definiu {2} como \"{3}\"."
+	}
+	"Activity Exec"
+	{
+		"pt_p"		"{1} executou {2}."
+	}
+	"Log Rcon"
+	{
+		"pt_p"		"{1} executou rcon: {2}"
+	}
+	"Kicked Reason"
+	{
+		"pt_p"		"Foste expulso por {1}: {2}"
+	}
+	"Kicked No Reason"
+	{
+		"pt_p"		"Foste expulso por {1}."
+	}
+	"Kick Usage"
+	{
+		"pt_p"		"Utilização: sm_kick <alvo> [motivo]"
+	}
+	"Slay Usage"
+	{
+		"pt_p"		"Utilização: sm_slay <alvo>"
+	}
+	"Slap Usage"
+	{
+		"pt_p"		"Utilização: sm_slap <alvo> [dano]"
+	}
+	"Respawn Usage"
+	{
+		"pt_p"		"Utilização: sm_respawn <alvo>"
+	}
+	"Respawn Nobody"
+	{
+		"pt_p"		"Ninguém para reviver: só jogadores mortos numa equipa podem ser revividos."
+	}
+	"Team Usage"
+	{
+		"pt_p"		"Utilização: sm_team <alvo> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"pt_p"		"Utilização: sm_swap <alvo>"
+	}
+	"Swap Nobody"
+	{
+		"pt_p"		"Ninguém para trocar: os espectadores ficam onde estão."
+	}
+	"Map Usage"
+	{
+		"pt_p"		"Utilização: sm_map <mapa>"
+	}
+	"Map Not Found"
+	{
+		"pt_p"		"O mapa {1} não existe."
+	}
+	"Rcon Usage"
+	{
+		"pt_p"		"Utilização: sm_rcon <comando>"
+	}
+	"Rcon Sent"
+	{
+		"pt_p"		"Enviado para a consola do servidor: {1}"
+	}
+	"Cvar Usage"
+	{
+		"pt_p"		"Utilização: sm_cvar <cvar> [valor]"
+	}
+	"Cvar Not Found"
+	{
+		"pt_p"		"A ConVar {1} não existe."
+	}
+	"Cvar Protected"
+	{
+		"pt_p"		"{1} está protegida: precisa da permissão rcon."
+	}
+	"Cvar Value"
+	{
+		"pt_p"		"{1} é \"{2}\"."
+	}
+	"Exec Usage"
+	{
+		"pt_p"		"Utilização: sm_exec <ficheiro>"
+	}
+	"Menu Title"
+	{
+		"pt_p"		"Menu de admin"
+	}
+	"Menu Kick"
+	{
+		"pt_p"		"Expulsar um jogador"
+	}
+	"Menu Slay"
+	{
+		"pt_p"		"Matar um jogador"
+	}
+	"Menu Slap"
+	{
+		"pt_p"		"Dar uma chapada a um jogador"
+	}
+	"Menu Respawn"
+	{
+		"pt_p"		"Reviver um jogador"
+	}
+	"Menu Team"
+	{
+		"pt_p"		"Mover um jogador para uma equipa"
+	}
+	"Menu Map"
+	{
+		"pt_p"		"Mudar o mapa"
+	}
+	"Menu Restart"
+	{
+		"pt_p"		"Reiniciar o jogo"
+	}
+	"Menu Nothing"
+	{
+		"pt_p"		"Nada que possas usar"
+	}
+	"Menu Pick Player"
+	{
+		"pt_p"		"Escolhe um jogador"
+	}
+	"Menu No Players"
+	{
+		"pt_p"		"Nenhum jogador corresponde"
+	}
+	"Menu Slap Damage"
+	{
+		"pt_p"		"Dano da chapada"
+	}
+	"Menu Pick Team"
+	{
+		"pt_p"		"Escolhe uma equipa"
+	}
+	"Menu Pick Map"
+	{
+		"pt_p"		"Escolhe um mapa"
+	}
+	"Menu No Maps"
+	{
+		"pt_p"		"Nenhum mapa na lista"
+	}
+	"Team T"
+	{
+		"pt_p"		"Terroristas"
+	}
+	"Team CT"
+	{
+		"pt_p"		"Contraterroristas"
+	}
+	"Team Spectator"
+	{
+		"pt_p"		"Espectadores"
+	}
+}

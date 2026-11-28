@@ -1,0 +1,224 @@
+// AdminCommands_s2m: Finnish phrases (fi). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"fi"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"fi"		"ADMIN"
+	}
+	"See Console"
+	{
+		"fi"		"Katso tuloste konsolista."
+	}
+	"Players Only"
+	{
+		"fi"		"Vain pelissä oleva pelaaja voi käyttää tätä."
+	}
+	"Activity Kicked"
+	{
+		"fi"		"{1} potkaisi pelaajan {2}."
+	}
+	"Activity Kicked Reason"
+	{
+		"fi"		"{1} potkaisi pelaajan {2} ({3})."
+	}
+	"Activity Slayed"
+	{
+		"fi"		"{1} tappoi pelaajan {2}."
+	}
+	"Activity Slapped"
+	{
+		"fi"		"{1} läimäytti pelaajaa {2} ({3} vahinkoa)."
+	}
+	"Activity Respawned"
+	{
+		"fi"		"{1} herätti henkiin pelaajan {2}."
+	}
+	"Activity Team T"
+	{
+		"fi"		"{1} siirsi pelaajan {2} terroristeihin."
+	}
+	"Activity Team CT"
+	{
+		"fi"		"{1} siirsi pelaajan {2} terrorisminvastaisiin."
+	}
+	"Activity Team Spectator"
+	{
+		"fi"		"{1} siirsi pelaajan {2} katsojiin."
+	}
+	"Activity Swapped"
+	{
+		"fi"		"{1} vaihtoi pelaajan {2} joukkuetta."
+	}
+	"Activity Map"
+	{
+		"fi"		"{1} vaihtaa kartaksi {2}."
+	}
+	"Activity Restart"
+	{
+		"fi"		"{1} käynnisti pelin uudelleen."
+	}
+	"Activity Cvar"
+	{
+		"fi"		"{1} asetti {2} arvoon \"{3}\"."
+	}
+	"Activity Exec"
+	{
+		"fi"		"{1} suoritti {2}."
+	}
+	"Log Rcon"
+	{
+		"fi"		"{1} suoritti rconin: {2}"
+	}
+	"Kicked Reason"
+	{
+		"fi"		"{1} potkaisi sinut: {2}"
+	}
+	"Kicked No Reason"
+	{
+		"fi"		"{1} potkaisi sinut."
+	}
+	"Kick Usage"
+	{
+		"fi"		"Käyttö: sm_kick <kohde> [syy]"
+	}
+	"Slay Usage"
+	{
+		"fi"		"Käyttö: sm_slay <kohde>"
+	}
+	"Slap Usage"
+	{
+		"fi"		"Käyttö: sm_slap <kohde> [vahinko]"
+	}
+	"Respawn Usage"
+	{
+		"fi"		"Käyttö: sm_respawn <kohde>"
+	}
+	"Respawn Nobody"
+	{
+		"fi"		"Ei ketään herätettävää: vain joukkueessa olevan kuolleen pelaajan voi herättää."
+	}
+	"Team Usage"
+	{
+		"fi"		"Käyttö: sm_team <kohde> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"fi"		"Käyttö: sm_swap <kohde>"
+	}
+	"Swap Nobody"
+	{
+		"fi"		"Ei ketään vaihdettavaa: katsojat pysyvät paikallaan."
+	}
+	"Map Usage"
+	{
+		"fi"		"Käyttö: sm_map <kartta>"
+	}
+	"Map Not Found"
+	{
+		"fi"		"Karttaa {1} ei ole."
+	}
+	"Rcon Usage"
+	{
+		"fi"		"Käyttö: sm_rcon <komento>"
+	}
+	"Rcon Sent"
+	{
+		"fi"		"Lähetetty palvelimen konsoliin: {1}"
+	}
+	"Cvar Usage"
+	{
+		"fi"		"Käyttö: sm_cvar <cvar> [arvo]"
+	}
+	"Cvar Not Found"
+	{
+		"fi"		"ConVaria {1} ei ole."
+	}
+	"Cvar Protected"
+	{
+		"fi"		"{1} on suojattu: vaatii rcon-oikeuden."
+	}
+	"Cvar Value"
+	{
+		"fi"		"{1} on \"{2}\"."
+	}
+	"Exec Usage"
+	{
+		"fi"		"Käyttö: sm_exec <tiedosto>"
+	}
+	"Menu Title"
+	{
+		"fi"		"Adminvalikko"
+	}
+	"Menu Kick"
+	{
+		"fi"		"Potkaise pelaaja"
+	}
+	"Menu Slay"
+	{
+		"fi"		"Tapa pelaaja"
+	}
+	"Menu Slap"
+	{
+		"fi"		"Läimäytä pelaajaa"
+	}
+	"Menu Respawn"
+	{
+		"fi"		"Herätä pelaaja henkiin"
+	}
+	"Menu Team"
+	{
+		"fi"		"Siirrä pelaaja joukkueeseen"
+	}
+	"Menu Map"
+	{
+		"fi"		"Vaihda kartta"
+	}
+	"Menu Restart"
+	{
+		"fi"		"Käynnistä peli uudelleen"
+	}
+	"Menu Nothing"
+	{
+		"fi"		"Ei mitään käytettävissä"
+	}
+	"Menu Pick Player"
+	{
+		"fi"		"Valitse pelaaja"
+	}
+	"Menu No Players"
+	{
+		"fi"		"Ei sopivia pelaajia"
+	}
+	"Menu Slap Damage"
+	{
+		"fi"		"Läimäytyksen vahinko"
+	}
+	"Menu Pick Team"
+	{
+		"fi"		"Valitse joukkue"
+	}
+	"Menu Pick Map"
+	{
+		"fi"		"Valitse kartta"
+	}
+	"Menu No Maps"
+	{
+		"fi"		"Listalla ei ole karttoja"
+	}
+	"Team T"
+	{
+		"fi"		"Terroristit"
+	}
+	"Team CT"
+	{
+		"fi"		"Terrorisminvastaiset"
+	}
+	"Team Spectator"
+	{
+		"fi"		"Katsojat"
+	}
+}

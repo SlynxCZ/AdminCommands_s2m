@@ -1,0 +1,224 @@
+// AdminCommands_s2m: Hebrew phrases (he). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"he"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"he"		"ADMIN"
+	}
+	"See Console"
+	{
+		"he"		"הפלט נמצא בקונסולה שלך."
+	}
+	"Players Only"
+	{
+		"he"		"רק שחקן שנמצא במשחק יכול להשתמש בזה."
+	}
+	"Activity Kicked"
+	{
+		"he"		"{1} העיף את {2}."
+	}
+	"Activity Kicked Reason"
+	{
+		"he"		"{1} העיף את {2} ({3})."
+	}
+	"Activity Slayed"
+	{
+		"he"		"{1} הרג את {2}."
+	}
+	"Activity Slapped"
+	{
+		"he"		"{1} סטר ל-{2} ({3} נזק)."
+	}
+	"Activity Respawned"
+	{
+		"he"		"{1} החיה את {2}."
+	}
+	"Activity Team T"
+	{
+		"he"		"{1} העביר את {2} לטרוריסטים."
+	}
+	"Activity Team CT"
+	{
+		"he"		"{1} העביר את {2} ללוחמים בטרור."
+	}
+	"Activity Team Spectator"
+	{
+		"he"		"{1} העביר את {2} לצופים."
+	}
+	"Activity Swapped"
+	{
+		"he"		"{1} החליף את הקבוצה של {2}."
+	}
+	"Activity Map"
+	{
+		"he"		"{1} מחליף את המפה ל-{2}."
+	}
+	"Activity Restart"
+	{
+		"he"		"{1} הפעיל מחדש את המשחק."
+	}
+	"Activity Cvar"
+	{
+		"he"		"{1} הגדיר את {2} ל-\"{3}\"."
+	}
+	"Activity Exec"
+	{
+		"he"		"{1} הריץ את {2}."
+	}
+	"Log Rcon"
+	{
+		"he"		"{1} הריץ rcon: {2}"
+	}
+	"Kicked Reason"
+	{
+		"he"		"הועפת על ידי {1}: {2}"
+	}
+	"Kicked No Reason"
+	{
+		"he"		"הועפת על ידי {1}."
+	}
+	"Kick Usage"
+	{
+		"he"		"שימוש: sm_kick <מטרה> [סיבה]"
+	}
+	"Slay Usage"
+	{
+		"he"		"שימוש: sm_slay <מטרה>"
+	}
+	"Slap Usage"
+	{
+		"he"		"שימוש: sm_slap <מטרה> [נזק]"
+	}
+	"Respawn Usage"
+	{
+		"he"		"שימוש: sm_respawn <מטרה>"
+	}
+	"Respawn Nobody"
+	{
+		"he"		"אין את מי להחיות: ניתן להחיות רק שחקנים מתים שנמצאים בקבוצה."
+	}
+	"Team Usage"
+	{
+		"he"		"שימוש: sm_team <מטרה> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"he"		"שימוש: sm_swap <מטרה>"
+	}
+	"Swap Nobody"
+	{
+		"he"		"אין את מי להחליף: צופים נשארים במקומם."
+	}
+	"Map Usage"
+	{
+		"he"		"שימוש: sm_map <מפה>"
+	}
+	"Map Not Found"
+	{
+		"he"		"אין מפה {1}."
+	}
+	"Rcon Usage"
+	{
+		"he"		"שימוש: sm_rcon <פקודה>"
+	}
+	"Rcon Sent"
+	{
+		"he"		"נשלח לקונסולת השרת: {1}"
+	}
+	"Cvar Usage"
+	{
+		"he"		"שימוש: sm_cvar <cvar> [ערך]"
+	}
+	"Cvar Not Found"
+	{
+		"he"		"אין ConVar בשם {1}."
+	}
+	"Cvar Protected"
+	{
+		"he"		"{1} מוגן: נדרשת הרשאת rcon."
+	}
+	"Cvar Value"
+	{
+		"he"		"הערך של {1} הוא \"{2}\"."
+	}
+	"Exec Usage"
+	{
+		"he"		"שימוש: sm_exec <קובץ>"
+	}
+	"Menu Title"
+	{
+		"he"		"תפריט אדמין"
+	}
+	"Menu Kick"
+	{
+		"he"		"העף שחקן"
+	}
+	"Menu Slay"
+	{
+		"he"		"הרוג שחקן"
+	}
+	"Menu Slap"
+	{
+		"he"		"סטור לשחקן"
+	}
+	"Menu Respawn"
+	{
+		"he"		"החיה שחקן"
+	}
+	"Menu Team"
+	{
+		"he"		"העבר שחקן לקבוצה"
+	}
+	"Menu Map"
+	{
+		"he"		"החלף מפה"
+	}
+	"Menu Restart"
+	{
+		"he"		"הפעל מחדש את המשחק"
+	}
+	"Menu Nothing"
+	{
+		"he"		"אין דבר שמותר לך להשתמש בו"
+	}
+	"Menu Pick Player"
+	{
+		"he"		"בחר שחקן"
+	}
+	"Menu No Players"
+	{
+		"he"		"אין שחקן מתאים"
+	}
+	"Menu Slap Damage"
+	{
+		"he"		"נזק סטירה"
+	}
+	"Menu Pick Team"
+	{
+		"he"		"בחר קבוצה"
+	}
+	"Menu Pick Map"
+	{
+		"he"		"בחר מפה"
+	}
+	"Menu No Maps"
+	{
+		"he"		"אין מפות ברשימה"
+	}
+	"Team T"
+	{
+		"he"		"טרוריסטים"
+	}
+	"Team CT"
+	{
+		"he"		"לוחמים בטרור"
+	}
+	"Team Spectator"
+	{
+		"he"		"צופים"
+	}
+}

@@ -1,0 +1,224 @@
+// AdminCommands_s2m: French phrases (fr). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"fr"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"fr"		"ADMIN"
+	}
+	"See Console"
+	{
+		"fr"		"Consultez votre console pour le résultat."
+	}
+	"Players Only"
+	{
+		"fr"		"Seul un joueur en jeu peut utiliser ceci."
+	}
+	"Activity Kicked"
+	{
+		"fr"		"{1} a expulsé {2}."
+	}
+	"Activity Kicked Reason"
+	{
+		"fr"		"{1} a expulsé {2} ({3})."
+	}
+	"Activity Slayed"
+	{
+		"fr"		"{1} a tué {2}."
+	}
+	"Activity Slapped"
+	{
+		"fr"		"{1} a giflé {2} pour {3} dégâts."
+	}
+	"Activity Respawned"
+	{
+		"fr"		"{1} a fait réapparaître {2}."
+	}
+	"Activity Team T"
+	{
+		"fr"		"{1} a déplacé {2} chez les terroristes."
+	}
+	"Activity Team CT"
+	{
+		"fr"		"{1} a déplacé {2} chez les anti-terroristes."
+	}
+	"Activity Team Spectator"
+	{
+		"fr"		"{1} a déplacé {2} chez les spectateurs."
+	}
+	"Activity Swapped"
+	{
+		"fr"		"{1} a changé l'équipe de {2}."
+	}
+	"Activity Map"
+	{
+		"fr"		"{1} change la carte pour {2}."
+	}
+	"Activity Restart"
+	{
+		"fr"		"{1} a redémarré la partie."
+	}
+	"Activity Cvar"
+	{
+		"fr"		"{1} a réglé {2} sur \"{3}\"."
+	}
+	"Activity Exec"
+	{
+		"fr"		"{1} a exécuté {2}."
+	}
+	"Log Rcon"
+	{
+		"fr"		"{1} a lancé rcon : {2}"
+	}
+	"Kicked Reason"
+	{
+		"fr"		"Vous avez été expulsé par {1} : {2}"
+	}
+	"Kicked No Reason"
+	{
+		"fr"		"Vous avez été expulsé par {1}."
+	}
+	"Kick Usage"
+	{
+		"fr"		"Utilisation : sm_kick <cible> [raison]"
+	}
+	"Slay Usage"
+	{
+		"fr"		"Utilisation : sm_slay <cible>"
+	}
+	"Slap Usage"
+	{
+		"fr"		"Utilisation : sm_slap <cible> [dégâts]"
+	}
+	"Respawn Usage"
+	{
+		"fr"		"Utilisation : sm_respawn <cible>"
+	}
+	"Respawn Nobody"
+	{
+		"fr"		"Personne à faire réapparaître : seuls les joueurs morts dans une équipe peuvent l'être."
+	}
+	"Team Usage"
+	{
+		"fr"		"Utilisation : sm_team <cible> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"fr"		"Utilisation : sm_swap <cible>"
+	}
+	"Swap Nobody"
+	{
+		"fr"		"Personne à échanger : les spectateurs restent où ils sont."
+	}
+	"Map Usage"
+	{
+		"fr"		"Utilisation : sm_map <carte>"
+	}
+	"Map Not Found"
+	{
+		"fr"		"La carte {1} n'existe pas."
+	}
+	"Rcon Usage"
+	{
+		"fr"		"Utilisation : sm_rcon <commande>"
+	}
+	"Rcon Sent"
+	{
+		"fr"		"Envoyé à la console du serveur : {1}"
+	}
+	"Cvar Usage"
+	{
+		"fr"		"Utilisation : sm_cvar <cvar> [valeur]"
+	}
+	"Cvar Not Found"
+	{
+		"fr"		"La ConVar {1} n'existe pas."
+	}
+	"Cvar Protected"
+	{
+		"fr"		"{1} est protégée : il faut la permission rcon."
+	}
+	"Cvar Value"
+	{
+		"fr"		"{1} vaut \"{2}\"."
+	}
+	"Exec Usage"
+	{
+		"fr"		"Utilisation : sm_exec <fichier>"
+	}
+	"Menu Title"
+	{
+		"fr"		"Menu admin"
+	}
+	"Menu Kick"
+	{
+		"fr"		"Expulser un joueur"
+	}
+	"Menu Slay"
+	{
+		"fr"		"Tuer un joueur"
+	}
+	"Menu Slap"
+	{
+		"fr"		"Gifler un joueur"
+	}
+	"Menu Respawn"
+	{
+		"fr"		"Faire réapparaître un joueur"
+	}
+	"Menu Team"
+	{
+		"fr"		"Déplacer un joueur dans une équipe"
+	}
+	"Menu Map"
+	{
+		"fr"		"Changer de carte"
+	}
+	"Menu Restart"
+	{
+		"fr"		"Redémarrer la partie"
+	}
+	"Menu Nothing"
+	{
+		"fr"		"Rien que vous puissiez utiliser"
+	}
+	"Menu Pick Player"
+	{
+		"fr"		"Choisissez un joueur"
+	}
+	"Menu No Players"
+	{
+		"fr"		"Aucun joueur ne convient"
+	}
+	"Menu Slap Damage"
+	{
+		"fr"		"Dégâts de la gifle"
+	}
+	"Menu Pick Team"
+	{
+		"fr"		"Choisissez une équipe"
+	}
+	"Menu Pick Map"
+	{
+		"fr"		"Choisissez une carte"
+	}
+	"Menu No Maps"
+	{
+		"fr"		"Aucune carte dans la liste"
+	}
+	"Team T"
+	{
+		"fr"		"Terroristes"
+	}
+	"Team CT"
+	{
+		"fr"		"Anti-terroristes"
+	}
+	"Team Spectator"
+	{
+		"fr"		"Spectateurs"
+	}
+}

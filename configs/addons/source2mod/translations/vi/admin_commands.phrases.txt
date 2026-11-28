@@ -1,0 +1,224 @@
+// AdminCommands_s2m: Vietnamese phrases (vi). The English text and the #format lines are in ../admin_commands.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"vi"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"vi"		"ADMIN"
+	}
+	"See Console"
+	{
+		"vi"		"Xem kết quả trong console của bạn."
+	}
+	"Players Only"
+	{
+		"vi"		"Chỉ người chơi trong game mới dùng được lệnh này."
+	}
+	"Activity Kicked"
+	{
+		"vi"		"{1} đã kick {2}."
+	}
+	"Activity Kicked Reason"
+	{
+		"vi"		"{1} đã kick {2} ({3})."
+	}
+	"Activity Slayed"
+	{
+		"vi"		"{1} đã giết {2}."
+	}
+	"Activity Slapped"
+	{
+		"vi"		"{1} đã tát {2} gây {3} sát thương."
+	}
+	"Activity Respawned"
+	{
+		"vi"		"{1} đã hồi sinh {2}."
+	}
+	"Activity Team T"
+	{
+		"vi"		"{1} đã chuyển {2} sang phe khủng bố."
+	}
+	"Activity Team CT"
+	{
+		"vi"		"{1} đã chuyển {2} sang phe chống khủng bố."
+	}
+	"Activity Team Spectator"
+	{
+		"vi"		"{1} đã chuyển {2} sang khán giả."
+	}
+	"Activity Swapped"
+	{
+		"vi"		"{1} đã đổi phe của {2}."
+	}
+	"Activity Map"
+	{
+		"vi"		"{1} đang đổi map sang {2}."
+	}
+	"Activity Restart"
+	{
+		"vi"		"{1} đã khởi động lại game."
+	}
+	"Activity Cvar"
+	{
+		"vi"		"{1} đã đặt {2} thành \"{3}\"."
+	}
+	"Activity Exec"
+	{
+		"vi"		"{1} đã thực thi {2}."
+	}
+	"Log Rcon"
+	{
+		"vi"		"{1} đã chạy rcon: {2}"
+	}
+	"Kicked Reason"
+	{
+		"vi"		"Bạn đã bị {1} kick: {2}"
+	}
+	"Kicked No Reason"
+	{
+		"vi"		"Bạn đã bị {1} kick."
+	}
+	"Kick Usage"
+	{
+		"vi"		"Cách dùng: sm_kick <mục tiêu> [lý do]"
+	}
+	"Slay Usage"
+	{
+		"vi"		"Cách dùng: sm_slay <mục tiêu>"
+	}
+	"Slap Usage"
+	{
+		"vi"		"Cách dùng: sm_slap <mục tiêu> [sát thương]"
+	}
+	"Respawn Usage"
+	{
+		"vi"		"Cách dùng: sm_respawn <mục tiêu>"
+	}
+	"Respawn Nobody"
+	{
+		"vi"		"Không có ai để hồi sinh: chỉ hồi sinh được người chơi đã chết trong một đội."
+	}
+	"Team Usage"
+	{
+		"vi"		"Cách dùng: sm_team <mục tiêu> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"vi"		"Cách dùng: sm_swap <mục tiêu>"
+	}
+	"Swap Nobody"
+	{
+		"vi"		"Không có ai để đổi phe: khán giả vẫn giữ nguyên."
+	}
+	"Map Usage"
+	{
+		"vi"		"Cách dùng: sm_map <map>"
+	}
+	"Map Not Found"
+	{
+		"vi"		"Không có map {1}."
+	}
+	"Rcon Usage"
+	{
+		"vi"		"Cách dùng: sm_rcon <lệnh>"
+	}
+	"Rcon Sent"
+	{
+		"vi"		"Đã gửi tới console server: {1}"
+	}
+	"Cvar Usage"
+	{
+		"vi"		"Cách dùng: sm_cvar <cvar> [giá trị]"
+	}
+	"Cvar Not Found"
+	{
+		"vi"		"Không có ConVar {1}."
+	}
+	"Cvar Protected"
+	{
+		"vi"		"{1} được bảo vệ: cần quyền rcon."
+	}
+	"Cvar Value"
+	{
+		"vi"		"{1} là \"{2}\"."
+	}
+	"Exec Usage"
+	{
+		"vi"		"Cách dùng: sm_exec <tệp>"
+	}
+	"Menu Title"
+	{
+		"vi"		"Menu admin"
+	}
+	"Menu Kick"
+	{
+		"vi"		"Kick người chơi"
+	}
+	"Menu Slay"
+	{
+		"vi"		"Giết người chơi"
+	}
+	"Menu Slap"
+	{
+		"vi"		"Tát người chơi"
+	}
+	"Menu Respawn"
+	{
+		"vi"		"Hồi sinh người chơi"
+	}
+	"Menu Team"
+	{
+		"vi"		"Chuyển người chơi sang đội"
+	}
+	"Menu Map"
+	{
+		"vi"		"Đổi map"
+	}
+	"Menu Restart"
+	{
+		"vi"		"Khởi động lại game"
+	}
+	"Menu Nothing"
+	{
+		"vi"		"Không có mục nào bạn được dùng"
+	}
+	"Menu Pick Player"
+	{
+		"vi"		"Chọn người chơi"
+	}
+	"Menu No Players"
+	{
+		"vi"		"Không có người chơi phù hợp"
+	}
+	"Menu Slap Damage"
+	{
+		"vi"		"Sát thương khi tát"
+	}
+	"Menu Pick Team"
+	{
+		"vi"		"Chọn đội"
+	}
+	"Menu Pick Map"
+	{
+		"vi"		"Chọn map"
+	}
+	"Menu No Maps"
+	{
+		"vi"		"Không có map nào trong danh sách"
+	}
+	"Team T"
+	{
+		"vi"		"Khủng bố"
+	}
+	"Team CT"
+	{
+		"vi"		"Chống khủng bố"
+	}
+	"Team Spectator"
+	{
+		"vi"		"Khán giả"
+	}
+}
