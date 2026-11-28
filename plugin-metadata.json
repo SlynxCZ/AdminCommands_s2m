@@ -1,0 +1,8 @@
+{
+    "name": "admin_commands",
+    "display_name": "AdminCommands",
+    "description": "Admin commands: kick, slay, slap, respawn, team, map, rcon, cvar, exec, who, and an admin menu",
+    "author": "Slynx (˙·٠● S l y n x ●٠·˙)",
+    "url": "https://github.com/SlynxCZ/AdminCommands_s2m",
+    "version": "{{semver}} @ {{github-sha}}"
+}

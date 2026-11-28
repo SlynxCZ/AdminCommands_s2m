@@ -1,0 +1,310 @@
+// AdminCommands_s2m: every line the plugin prints. A language of your own goes
+// next to "en" in each phrase (or into translations/<code>/admin_commands.phrases.txt).
+// The targeting errors ("No matching client", ...) are the core's common.phrases.
+"Phrases"
+{
+	"Prefix"
+	{
+		"en"		"[Admin]"
+		"cze"		"[Admin]"
+	}
+	"Anonymous Admin"
+	{
+		"en"		"ADMIN"
+		"cze"		"ADMIN"
+	}
+	"See Console"
+	{
+		"en"		"See your console for the output."
+		"cze"		"Výpis je v konzoli."
+	}
+	"Players Only"
+	{
+		"en"		"Only a player in game can use this."
+		"cze"		"Tohle může použít jen hráč ve hře."
+	}
+
+	// ---- what an admin did, in everybody's chat: {1} the admin, {2} the target ----
+	"Activity Kicked"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} kicked {2}."
+		"cze"		"{1} vyhodil {2}."
+	}
+	"Activity Kicked Reason"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"en"		"{1} kicked {2} ({3})."
+		"cze"		"{1} vyhodil {2} ({3})."
+	}
+	"Activity Slayed"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} slayed {2}."
+		"cze"		"{1} zabil {2}."
+	}
+	"Activity Slapped"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"en"		"{1} slapped {2} for {3} damage."
+		"cze"		"{1} dal facku {2} za {3} HP."
+	}
+	"Activity Respawned"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} respawned {2}."
+		"cze"		"{1} oživil {2}."
+	}
+	"Activity Team T"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} moved {2} to the terrorists."
+		"cze"		"{1} přesunul {2} k teroristům."
+	}
+	"Activity Team CT"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} moved {2} to the counter-terrorists."
+		"cze"		"{1} přesunul {2} k protiteroristům."
+	}
+	"Activity Team Spectator"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} moved {2} to the spectators."
+		"cze"		"{1} přesunul {2} mezi diváky."
+	}
+	"Activity Swapped"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} swapped the team of {2}."
+		"cze"		"{1} prohodil tým {2}."
+	}
+	"Activity Map"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} is changing the map to {2}."
+		"cze"		"{1} mění mapu na {2}."
+	}
+	"Activity Restart"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} restarted the game."
+		"cze"		"{1} restartoval hru."
+	}
+	"Activity Cvar"
+	{
+		"#format"	"{1:s},{2:s},{3:s}"
+		"en"		"{1} set {2} to \"{3}\"."
+		"cze"		"{1} nastavil {2} na \"{3}\"."
+	}
+	"Activity Exec"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} executed {2}."
+		"cze"		"{1} spustil {2}."
+	}
+	// Only in the log.
+	"Log Rcon"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} ran rcon: {2}"
+	}
+
+	// ---- what a kicked player finds in their console ----
+	"Kicked Reason"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"You were kicked by {1}: {2}"
+		"cze"		"Vyhodil tě {1}: {2}"
+	}
+	"Kicked No Reason"
+	{
+		"#format"	"{1:s}"
+		"en"		"You were kicked by {1}."
+		"cze"		"Vyhodil tě {1}."
+	}
+
+	// ---- command answers ----
+	"Kick Usage"
+	{
+		"en"		"Usage: sm_kick <target> [reason]"
+		"cze"		"Použití: sm_kick <cíl> [důvod]"
+	}
+	"Slay Usage"
+	{
+		"en"		"Usage: sm_slay <target>"
+		"cze"		"Použití: sm_slay <cíl>"
+	}
+	"Slap Usage"
+	{
+		"en"		"Usage: sm_slap <target> [damage]"
+		"cze"		"Použití: sm_slap <cíl> [poškození]"
+	}
+	"Respawn Usage"
+	{
+		"en"		"Usage: sm_respawn <target>"
+		"cze"		"Použití: sm_respawn <cíl>"
+	}
+	"Respawn Nobody"
+	{
+		"en"		"Nobody to respawn: only dead players on a team can be."
+		"cze"		"Není koho oživit: oživit jde jen mrtvého hráče v týmu."
+	}
+	"Team Usage"
+	{
+		"en"		"Usage: sm_team <target> <t|ct|spec>"
+		"cze"		"Použití: sm_team <cíl> <t|ct|spec>"
+	}
+	"Swap Usage"
+	{
+		"en"		"Usage: sm_swap <target>"
+		"cze"		"Použití: sm_swap <cíl>"
+	}
+	"Swap Nobody"
+	{
+		"en"		"Nobody to swap: spectators stay where they are."
+		"cze"		"Není koho prohodit: diváci zůstávají, kde jsou."
+	}
+	"Map Usage"
+	{
+		"en"		"Usage: sm_map <map>"
+		"cze"		"Použití: sm_map <mapa>"
+	}
+	"Map Not Found"
+	{
+		"#format"	"{1:s}"
+		"en"		"There is no map {1}."
+		"cze"		"Mapa {1} neexistuje."
+	}
+	"Rcon Usage"
+	{
+		"en"		"Usage: sm_rcon <command>"
+		"cze"		"Použití: sm_rcon <příkaz>"
+	}
+	"Rcon Sent"
+	{
+		"#format"	"{1:s}"
+		"en"		"Sent to the server console: {1}"
+		"cze"		"Posláno do konzole serveru: {1}"
+	}
+	"Cvar Usage"
+	{
+		"en"		"Usage: sm_cvar <cvar> [value]"
+		"cze"		"Použití: sm_cvar <cvar> [hodnota]"
+	}
+	"Cvar Not Found"
+	{
+		"#format"	"{1:s}"
+		"en"		"There is no ConVar {1}."
+		"cze"		"ConVar {1} neexistuje."
+	}
+	"Cvar Protected"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} is protected: it needs the rcon permission."
+		"cze"		"{1} je chráněný: potřebuje oprávnění rcon."
+	}
+	"Cvar Value"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} is \"{2}\"."
+		"cze"		"{1} je \"{2}\"."
+	}
+	"Exec Usage"
+	{
+		"en"		"Usage: sm_exec <file>"
+		"cze"		"Použití: sm_exec <soubor>"
+	}
+
+	// ---- the admin menu ----
+	"Menu Title"
+	{
+		"en"		"Admin menu"
+		"cze"		"Admin menu"
+	}
+	"Menu Kick"
+	{
+		"en"		"Kick a player"
+		"cze"		"Vyhodit hráče"
+	}
+	"Menu Slay"
+	{
+		"en"		"Slay a player"
+		"cze"		"Zabít hráče"
+	}
+	"Menu Slap"
+	{
+		"en"		"Slap a player"
+		"cze"		"Dát facku hráči"
+	}
+	"Menu Respawn"
+	{
+		"en"		"Respawn a player"
+		"cze"		"Oživit hráče"
+	}
+	"Menu Team"
+	{
+		"en"		"Move a player to a team"
+		"cze"		"Přesunout hráče do týmu"
+	}
+	"Menu Map"
+	{
+		"en"		"Change the map"
+		"cze"		"Změnit mapu"
+	}
+	"Menu Restart"
+	{
+		"en"		"Restart the game"
+		"cze"		"Restartovat hru"
+	}
+	"Menu Nothing"
+	{
+		"en"		"Nothing you may use"
+		"cze"		"Nic, co smíš použít"
+	}
+	"Menu Pick Player"
+	{
+		"en"		"Pick a player"
+		"cze"		"Vyber hráče"
+	}
+	"Menu No Players"
+	{
+		"en"		"No player fits"
+		"cze"		"Žádný hráč nevyhovuje"
+	}
+	"Menu Slap Damage"
+	{
+		"en"		"Slap damage"
+		"cze"		"Poškození facky"
+	}
+	"Menu Pick Team"
+	{
+		"en"		"Pick a team"
+		"cze"		"Vyber tým"
+	}
+	"Menu Pick Map"
+	{
+		"en"		"Pick a map"
+		"cze"		"Vyber mapu"
+	}
+	"Menu No Maps"
+	{
+		"en"		"No maps in the list"
+		"cze"		"V seznamu nejsou mapy"
+	}
+	"Team T"
+	{
+		"en"		"Terrorists"
+		"cze"		"Teroristé"
+	}
+	"Team CT"
+	{
+		"en"		"Counter-terrorists"
+		"cze"		"Protiteroristé"
+	}
+	"Team Spectator"
+	{
+		"en"		"Spectators"
+		"cze"		"Diváci"
+	}
+}
