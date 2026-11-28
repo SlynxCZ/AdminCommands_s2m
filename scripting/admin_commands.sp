@@ -568,15 +568,14 @@ bool DoSlap(int target, int damage)
 	if (pawn == NULL_ENTITY || !pawn.IsAlive())
 		return false;
 
+	// Real damage through the game (armor, the kill feed, a death that
+	// counts); the game's TakeDamage wants an attacker with a pawn, so the
+	// slapped player is their own.
 	if (damage > 0)
 	{
-		int health = player.GetHealth() - damage;
-		if (health <= 0)
-		{
-			pawn.CommitSuicide(false, true);
+		player.TakeDamage(player, damage, DMG_GENERIC);
+		if (!pawn.IsAlive())
 			return true;
-		}
-		player.SetHealth(health);
 	}
 
 	float velocity[3];
