@@ -431,19 +431,92 @@ int FindTargets(Source2ModCommandContext ctx, const char[] pattern, int flags, i
 	return count;
 }
 
-// Everything from argument `from` on, as one line ("kick #3 being rude").
+/*
+ * The arguments, split here rather than by the engine: its tokenizer breaks
+ * at ':' as well, so a SteamID target ("STEAM_1:0:12345", "[U:1:24690]") or
+ * "sm_rcon say a:b" would arrive in pieces. ArgS() is the line after the
+ * command as it was typed; it is split on spaces, a "quoted" part kept whole.
+ * Argument 1 is the first one.
+ */
+
+// Where argument `index` starts in `line` and how long it is; false when
+// there are fewer.
+bool FindArg(const char[] line, int index, int &start, int &length)
+{
+	int pos = 0, current = 0;
+	while (line[pos] != '\0')
+	{
+		while (line[pos] == ' ' || line[pos] == '\t')
+			pos++;
+		if (line[pos] == '\0')
+			break;
+
+		current++;
+		bool quoted = line[pos] == '"';
+		int begin = quoted ? pos + 1 : pos;
+		int end = begin;
+		while (line[end] != '\0' && (quoted ? line[end] != '"' : (line[end] != ' ' && line[end] != '\t')))
+			end++;
+
+		if (current == index)
+		{
+			start = begin;
+			length = end - begin;
+			return true;
+		}
+		pos = (quoted && line[end] == '"') ? end + 1 : end;
+	}
+	return false;
+}
+
+int CountArgs(Source2ModCommandArgs args)
+{
+	char line[512];
+	args.ArgS(line, sizeof(line));
+	int count = 0, start, length;
+	while (FindArg(line, count + 1, start, length))
+		count++;
+	return count;
+}
+
+void GetArg(Source2ModCommandArgs args, int index, char[] buffer, int maxlen)
+{
+	char line[512];
+	args.ArgS(line, sizeof(line));
+	int start, length;
+	buffer[0] = '\0';
+	if (!FindArg(line, index, start, length))
+		return;
+	int n = length < maxlen - 1 ? length : maxlen - 1;
+	for (int i = 0; i < n; i++)
+		buffer[i] = line[start + i];
+	buffer[n] = '\0';
+}
+
+// Everything from argument `from` on, as typed ("kick #3 being rude", an
+// rcon line with its colons and quotes).
 void JoinArgs(Source2ModCommandArgs args, int from, char[] buffer, int maxlen)
 {
+	char line[512];
+	args.ArgS(line, sizeof(line));
+	int start, length;
 	buffer[0] = '\0';
-	char part[256];
-	for (int i = from; i < args.ArgC(); i++)
-	{
-		args.Arg(i, part, sizeof(part));
-		if (buffer[0] != '\0')
-			Source2ModApi.Format(buffer, maxlen, "%s %s", buffer, part);
-		else
-			Source2ModUtils.Copy(buffer, maxlen, part);
-	}
+	if (!FindArg(line, from, start, length))
+		return;
+	// A quoted argument starts at its opening quote, kept as typed.
+	if (start > 0 && line[start - 1] == '"')
+		start--;
+	Source2ModUtils.Copy(buffer, maxlen, line[start]);
+}
+
+// A value or reason: one argument without its quotes ("sm_cvar hostname
+// "My server"" sets My server), or the rest of the line as typed.
+void RestArgs(Source2ModCommandArgs args, int from, char[] buffer, int maxlen)
+{
+	if (CountArgs(args) == from)
+		GetArg(args, from, buffer, maxlen);
+	else
+		JoinArgs(args, from, buffer, maxlen);
 }
 
 /* ============================================================================
@@ -559,14 +632,14 @@ int ParseTeam(const char[] text)
 
 public void Cmd_Kick(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Kick Usage");
 		return;
 	}
 	char pattern[128], reason[256], name[128];
-	args.Arg(1, pattern, sizeof(pattern));
-	JoinArgs(args, 2, reason, sizeof(reason));
+	GetArg(args, 1, pattern, sizeof(pattern));
+	RestArgs(args, 2, reason, sizeof(reason));
 
 	int targets[MAX_PLAYERS];
 	bool isPhrase;
@@ -586,13 +659,13 @@ public void Cmd_Kick(Source2ModCommandContext ctx, Source2ModCommandArgs args, b
 
 public void Cmd_Slay(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Slay Usage");
 		return;
 	}
 	char pattern[128], name[128];
-	args.Arg(1, pattern, sizeof(pattern));
+	GetArg(args, 1, pattern, sizeof(pattern));
 
 	int targets[MAX_PLAYERS];
 	bool isPhrase;
@@ -607,17 +680,17 @@ public void Cmd_Slay(Source2ModCommandContext ctx, Source2ModCommandArgs args, b
 
 public void Cmd_Slap(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Slap Usage");
 		return;
 	}
 	char pattern[128], name[128], arg[16];
-	args.Arg(1, pattern, sizeof(pattern));
+	GetArg(args, 1, pattern, sizeof(pattern));
 	int damage = 0;
-	if (args.ArgC() > 2)
+	if (CountArgs(args) > 1)
 	{
-		args.Arg(2, arg, sizeof(arg));
+		GetArg(args, 2, arg, sizeof(arg));
 		damage = Clamp(Source2ModUtils.StringToInt(arg), 0, 10000);
 	}
 
@@ -636,13 +709,13 @@ public void Cmd_Slap(Source2ModCommandContext ctx, Source2ModCommandArgs args, b
 
 public void Cmd_Respawn(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Respawn Usage");
 		return;
 	}
 	char pattern[128], name[128];
-	args.Arg(1, pattern, sizeof(pattern));
+	GetArg(args, 1, pattern, sizeof(pattern));
 
 	int targets[MAX_PLAYERS];
 	bool isPhrase;
@@ -664,14 +737,14 @@ public void Cmd_Respawn(Source2ModCommandContext ctx, Source2ModCommandArgs args
 
 public void Cmd_Team(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 3)
+	if (CountArgs(args) < 2)
 	{
 		Reply(ctx, "%t", "Team Usage");
 		return;
 	}
 	char pattern[128], name[128], arg[16];
-	args.Arg(1, pattern, sizeof(pattern));
-	args.Arg(2, arg, sizeof(arg));
+	GetArg(args, 1, pattern, sizeof(pattern));
+	GetArg(args, 2, arg, sizeof(arg));
 	int team = ParseTeam(arg);
 	if (team == -1)
 	{
@@ -701,13 +774,13 @@ void TeamActivity(int admin, const char[] name, bool isPhrase, int team)
 // To the other team: T and CT swap, a spectator stays where they are.
 public void Cmd_Swap(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Swap Usage");
 		return;
 	}
 	char pattern[128], name[128];
-	args.Arg(1, pattern, sizeof(pattern));
+	GetArg(args, 1, pattern, sizeof(pattern));
 
 	int targets[MAX_PLAYERS];
 	bool isPhrase;
@@ -740,13 +813,13 @@ public void Cmd_Swap(Source2ModCommandContext ctx, Source2ModCommandArgs args, b
 
 public void Cmd_Map(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Map Usage");
 		return;
 	}
 	char typed[PLATFORM_MAX_PATH], found[PLATFORM_MAX_PATH];
-	args.Arg(1, typed, sizeof(typed));
+	GetArg(args, 1, typed, sizeof(typed));
 	if (Source2ModMaps.FindMap(typed, found, sizeof(found)) == FindMap_NotFound)
 	{
 		Reply(ctx, "%t", "Map Not Found", typed);
@@ -778,14 +851,14 @@ public void Timer_ChangeMap(any data)
 // else (a ConVar, "cvar value") is handed to the server console as it is.
 public void Cmd_Rcon(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Rcon Usage");
 		return;
 	}
 	char line[512], command[128];
 	JoinArgs(args, 1, line, sizeof(line));
-	args.Arg(1, command, sizeof(command));
+	GetArg(args, 1, command, sizeof(command));
 
 	int admin = ctx.GetPlayerSlot().Get();
 	// Logged, never shown: the line may hold anything.
@@ -814,13 +887,13 @@ bool IsProtectedConVar(ConVar convar, const char[] name)
 
 public void Cmd_Cvar(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Cvar Usage");
 		return;
 	}
 	char name[128], value[256];
-	args.Arg(1, name, sizeof(name));
+	GetArg(args, 1, name, sizeof(name));
 
 	ConVar convar = CConVarRef.Find(name);
 	if (convar == null)
@@ -837,27 +910,27 @@ public void Cmd_Cvar(Source2ModCommandContext ctx, Source2ModCommandArgs args, b
 		return;
 	}
 
-	if (args.ArgC() < 3)
+	if (CountArgs(args) < 2)
 	{
 		convar.GetString(value, sizeof(value));
 		Reply(ctx, "%t", "Cvar Value", name, value);
 		return;
 	}
 
-	JoinArgs(args, 2, value, sizeof(value));
+	RestArgs(args, 2, value, sizeof(value));
 	convar.SetString(value);
 	ShowActivity(admin, "Activity Cvar", name, false, protect ? "***" : value);
 }
 
 public void Cmd_Exec(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
 {
-	if (args.ArgC() < 2)
+	if (CountArgs(args) < 1)
 	{
 		Reply(ctx, "%t", "Exec Usage");
 		return;
 	}
 	char file[PLATFORM_MAX_PATH];
-	args.Arg(1, file, sizeof(file));
+	GetArg(args, 1, file, sizeof(file));
 	// One file name, no second command smuggled in behind it.
 	if (Source2ModUtils.Find(file, ";") != -1 || Source2ModUtils.Find(file, "\"") != -1)
 	{
@@ -873,11 +946,11 @@ public void Cmd_Who(Source2ModCommandContext ctx, Source2ModCommandArgs args, bo
 {
 	int targets[MAX_PLAYERS];
 	int count = 0;
-	if (args.ArgC() > 1)
+	if (CountArgs(args) > 0)
 	{
 		char pattern[128], name[128];
 		bool isPhrase;
-		args.Arg(1, pattern, sizeof(pattern));
+		GetArg(args, 1, pattern, sizeof(pattern));
 		count = Source2ModTargeting.ProcessTargetString(pattern, ctx.GetPlayerSlot(), Target_Connected | Target_NoImmunity, targets, MAX_PLAYERS, name, sizeof(name), isPhrase);
 		if (count <= 0)
 		{
