@@ -2,3 +2,4 @@
 First release: kick, slay, slap, respawn, team, swap, map, rcon, cvar, exec, who and an admin menu, in one Source2Mod SourcePawn plugin.
 SteamID targets (STEAM_1:0:N, [U:1:N]) work, and colons in a kick reason, a cvar value or an rcon line are kept: the arguments no longer go through the engine tokenizer, which splits at colons.
 Slap damage goes through the game (armor, kill feed, scoreboard) instead of setting the health by hand.
+Commands are named without sm_ (sm_ and s2m_ still work on the console); a name the engine has is sm_<name> on the console and !<name> in chat with Source2Mod v1.0.70+.
