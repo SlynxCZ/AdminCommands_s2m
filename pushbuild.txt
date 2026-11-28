@@ -1,1 +1,2 @@
 # One line per release: append what changed and the CI cuts the next tag.
+First release: kick, slay, slap, respawn, team, swap, map, rcon, cvar, exec, who and an admin menu, in one Source2Mod SourcePawn plugin.
