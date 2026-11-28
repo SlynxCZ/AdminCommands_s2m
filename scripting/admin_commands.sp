@@ -44,10 +44,10 @@
  *   who                                   -> who is on, with SteamID and immunity
  *   admin                                 -> all of the above as a center menu
  *
- * Each command is sm_<name> on the console (SourceMod's names, so admins and
- * scripts keep them) and !<name> / /<name> in chat. A name the engine has
- * free (slap, who, ...) is also a console command without the prefix; one it
- * owns (kick, map, exec) stays the engine's on the console.
+ * Each command is its name on the console and !<name> / /<name> in chat. The
+ * engine has kick, map, rcon and exec already: on the console those are
+ * sm_kick, sm_map, sm_rcon and sm_exec, in chat still !kick and so on (the
+ * core takes a chat command without its sm_ prefix).
  *
  * Who may run what comes from the core's permissions (configs/permissions.json):
  * admin.kick, admin.slay, admin.slap, admin.respawn, admin.team, admin.map,
@@ -171,52 +171,23 @@ public void OnPluginStart()
 	RegisterAdminCommand("admin", Cmd_Admin, PERM_GENERIC);
 }
 
-// sm_<name> is ours on the console and in chat. The bare name too, unless the
-// engine (or another plugin) has it: then only "!name" and "/name" in chat
-// reach us, and the console keeps the engine's command.
-//
-// A taken name goes through Cmd_ChatOnly. The core listens on the bare name of
-// a chat listener as well (and RegisterConCommand on a taken name listens on
-// that command), so the engine's own "exec" of every cfg, or "+map" at the
-// start, would reach sm_exec / sm_map -- which run exec / the map change
-// again. Cmd_ChatOnly drops everything that does not come from chat. The
-// check takes hidden commands too (the engine's exec is one); a name of ours
-// from before a reload is in the core's table and is reclaimed, not "taken".
+// The bare name, as Source2Mod plugins name their commands ("kick", "!kick").
+// A name the engine (or another plugin) already has is registered as
+// sm_<name> instead: on the console that full name, in chat "!<name>" all the
+// same -- the core takes a chat command without its sm_ prefix (an older core
+// needs "!sm_<name>"). Registering the taken bare name would listen on the
+// engine's own command (its "exec" of every cfg, "+map" at the start). A
+// name of ours from before a hot reload is ours, not taken.
 void RegisterAdminCommand(const char[] name, Source2ModChatHandler handler, const char[] permission)
 {
-	char prefixed[64];
-	Source2ModApi.Format(prefixed, sizeof(prefixed), "sm_%s", name);
-	Source2ModCommands.RegisterConCommand(prefixed, handler, permission);
-
-	if (IsOwnCommand(name) || !Source2ModCommands.Exists(name, true))
-		Source2ModCommands.RegisterConCommand(name, handler, permission);
+	if (Source2ModCommands.Exists(name, true) && !IsOwnCommand(name))
+	{
+		char prefixed[64];
+		Source2ModApi.Format(prefixed, sizeof(prefixed), "sm_%s", name);
+		Source2ModCommands.RegisterConCommand(prefixed, handler, permission);
+	}
 	else
-		Source2ModCommands.RegisterChatListener(name, Cmd_ChatOnly, permission);
-}
-
-// "!kick" / "/kick" for a name the engine owns: the command of the same name
-// without its trigger, from chat only.
-public void Cmd_ChatOnly(Source2ModCommandContext ctx, Source2ModCommandArgs args, bool post)
-{
-	if (!ctx.IsFromChat())
-		return;
-
-	char name[64];
-	args.Arg(0, name, sizeof(name));
-	int start = (name[0] == '!' || name[0] == '/') ? 1 : 0;
-
-	if (Source2ModUtils.Equal(name[start], "kick", false))         Cmd_Kick(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "slay", false))    Cmd_Slay(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "slap", false))    Cmd_Slap(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "respawn", false)) Cmd_Respawn(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "team", false))    Cmd_Team(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "swap", false))    Cmd_Swap(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "map", false))     Cmd_Map(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "rcon", false))    Cmd_Rcon(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "cvar", false))    Cmd_Cvar(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "exec", false))    Cmd_Exec(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "who", false))     Cmd_Who(ctx, args, post);
-	else if (Source2ModUtils.Equal(name[start], "admin", false))   Cmd_Admin(ctx, args, post);
+		Source2ModCommands.RegisterConCommand(name, handler, permission);
 }
 
 // Ours from before a hot reload: the core keeps the ConCommand and hands it
@@ -509,7 +480,7 @@ void JoinArgs(Source2ModCommandArgs args, int from, char[] buffer, int maxlen)
 	Source2ModUtils.Copy(buffer, maxlen, line[start]);
 }
 
-// A value or reason: one argument without its quotes ("sm_cvar hostname
+// A value or reason: one argument without its quotes ("cvar hostname
 // "My server"" sets My server), or the rest of the line as typed.
 void RestArgs(Source2ModCommandArgs args, int from, char[] buffer, int maxlen)
 {

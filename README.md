@@ -22,22 +22,22 @@ On the first start Source2Mod writes `addons/source2mod/configs/admin_commands/c
 
 ## Commands
 
-Each is `sm_<name>` on the console, as in SourceMod, and `!<name>` / `/<name>` in chat. A name the engine does not have (`slap`, `who`, ...) also works on the console without the prefix; `kick`, `map` and `exec` stay the engine's there.
+Each command is its name on the console and `!<name>` / `/<name>` in chat. The engine already has `kick`, `map`, `rcon`, `exec`, so on the console those are `sm_kick`, `sm_map`, `sm_rcon`, `sm_exec`; in chat they are `!kick` all the same (Source2Mod v1.0.70 or newer, which takes a chat command without its `sm_` prefix; an older core wants `!sm_kick`).
 
 | Command | | Permission |
 |---|---|---|
 | `sm_kick <target> [reason]` | kick; the player finds the reason in their console | `admin.kick` |
-| `sm_slay <target>` | kill | `admin.slay` |
-| `sm_slap <target> [damage]` | push in a random direction, and damage (a slap that would kill, kills) | `admin.slap` |
-| `sm_respawn <target>` | bring back a dead player who is on a team | `admin.respawn` |
-| `sm_team <target> <t\|ct\|spec>` | move to a team (as `jointeam`: an alive player dies) | `admin.team` |
-| `sm_swap <target>` | T to CT and back, alive players stay alive | `admin.team` |
+| `slay <target>` | kill | `admin.slay` |
+| `slap <target> [damage]` | push in a random direction, and damage (a slap that would kill, kills) | `admin.slap` |
+| `respawn <target>` | bring back a dead player who is on a team | `admin.respawn` |
+| `team <target> <t\|ct\|spec>` | move to a team (as `jointeam`: an alive player dies) | `admin.team` |
+| `swap <target>` | T to CT and back, alive players stay alive | `admin.team` |
 | `sm_map <map>` | change the map (a Workshop map too) | `admin.map` |
 | `sm_rcon <command>` | run on the server console; a command's output comes back | `admin.rcon` |
-| `sm_cvar <cvar> [value]` | show or set a ConVar | `admin.cvar` |
+| `cvar <cvar> [value]` | show or set a ConVar | `admin.cvar` |
 | `sm_exec <file>` | run a cfg | `admin.config` |
-| `sm_who [target]` | user id, name, SteamID and immunity of everybody (or the target) | `admin.generic` |
-| `sm_admin` | the admin menu | `admin.generic` |
+| `who [target]` | user id, name, SteamID and immunity of everybody (or the target) | `admin.generic` |
+| `admin` | the admin menu | `admin.generic` |
 
 A target is the core's: `@all`, `@t`, `@ct`, `@spec`, `@alive`, `@dead`, `@bots`, `@humans`, `@me`, `@!me`, `@aim`, `#<userid>`, a SteamID, or part of a name. Immunity is the core's too: an admin cannot target someone of higher immunity. The server console may run everything.
 
